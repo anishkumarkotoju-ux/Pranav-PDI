@@ -1,0 +1,6 @@
+{
+  "name": "AutoPDI — Smart Vehicle Inspection & Maintenance Platform",
+  "description": "Smart pre-delivery vehicle inspection, maintenance tracking, PDF report generation, AI diagnostic assistance, and nearby PDI centre discovery.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
